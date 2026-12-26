@@ -1,4 +1,4 @@
-# Steno's Auto Dreamscapes Solver
+# Automated Dreamscapes Solver
 
 Here's my cute little applet for Dreamscapes enthusiasts who want to guarantee 32,100+
 
