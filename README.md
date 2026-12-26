@@ -1,6 +1,10 @@
+## $$ WARNING $$
+
+This tool can get you banned, since it is against CG TOS. Use at your own risk for educational purposes only!
+
 # Automated Dreamscapes Solver
 
-Here's my cute little applet for Dreamscapes enthusiasts who want to guarantee 32,100+
+Here's my cute little applet for Dreamscapes enthusiasts who want to guarantee 32,000+
 
 Two modes:
 
